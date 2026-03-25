@@ -1,0 +1,9 @@
+title: "TitleForge AI – Privacy Policy"
+description: "Privacy Policy for the TitleForge AI Chrome Extension"
+theme: minima
+
+plugins:
+  - jekyll-seo-tag
+
+# This makes the policy available at:
+# https://darkmessiah0071.github.io/titleforge-privacy/
