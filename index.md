@@ -115,3 +115,13 @@ If you have questions about this privacy policy, please contact us through the C
 ---
 
 *This privacy policy applies solely to the TitleForge AI Chrome extension (ID: bpkaeiibmcolnibpionkiekgnobgfknp) published by TitleForge on the Chrome Web Store.*
+
+---
+
+## 10. Trader Details, Cancellation & Terms of Service
+
+**TitleForge AI** is operated by **Cabling Gods Limited** (Company No. 17291267), Registered office: 200 Cumberland Road, London E13 8LT, United Kingdom. Contact email: [imdarkmessiah007@gmail.com](mailto:imdarkmessiah007@gmail.com).
+
+Paid subscriptions are processed by ExtensionPay (powered by Stripe) and can be cancelled at any time via the subscription management link inside the extension or through your ExtensionPay / Stripe receipt email. Cancellation takes effect at the end of your current billing period with no cancellation fees.
+
+For full terms, UK 14-day cooling-off rights (Consumer Contracts Regulations 2013), and refund details, please see our [Terms of Service](terms.html).
