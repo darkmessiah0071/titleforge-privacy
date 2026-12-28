@@ -122,6 +122,6 @@ If you have questions about this privacy policy, please contact us through the C
 
 **TitleForge AI** is operated by **Cabling Gods Limited** (Company No. 17291267), Registered office: 200 Cumberland Road, London E13 8LT, United Kingdom. Contact email: [imdarkmessiah007@gmail.com](mailto:imdarkmessiah007@gmail.com).
 
-Paid subscriptions are processed by ExtensionPay (powered by Stripe) and can be cancelled at any time via the subscription management link inside the extension or through your ExtensionPay / Stripe receipt email. Cancellation takes effect at the end of your current billing period with no cancellation fees.
+Paid subscriptions are processed by ExtensionPay (powered by Stripe) and can be cancelled at any time through your ExtensionPay / Stripe receipt email, or by emailing [imdarkmessiah007@gmail.com](mailto:imdarkmessiah007@gmail.com) from the address you used to pay so we can cancel it for you. Cancellation takes effect at the end of your current billing period with no cancellation fees.
 
 For full terms, UK 14-day cooling-off rights (Consumer Contracts Regulations 2013), and refund details, please see our [Terms of Service](terms.html).
