@@ -43,7 +43,7 @@ TitleForge AI offers free features and optional paid plans (such as Monthly, Yea
 
 You can cancel a Monthly or Yearly subscription at any time, with no cancellation fees:
 
-- Open the TitleForge AI extension in Chrome and click the subscription management link (for example, **Manage Subscription** or **Manage Account** inside the extension popup or settings); or
+- Email [imdarkmessiah007@gmail.com](mailto:imdarkmessiah007@gmail.com) from the address you used to pay, and we will cancel it for you; or
 - Use the subscription management link included in your **ExtensionPay / Stripe receipt email**.
 
 Cancellation takes effect at the end of your current billing period. You will keep access to paid features until that period ends, and you will not be billed again.
