@@ -1,0 +1,20 @@
+# TitleForge AI
+
+> Chrome extension that suggests SEO meta titles and meta descriptions for a web page, using Chrome's built-in Gemini Nano model when available and a keyword-based method otherwise. Processing happens on the user's device.
+
+## Key pages
+
+- [Home](https://darkmessiah0071.github.io/titleforge-privacy/home.html): Features, pricing, cancellation and support
+- [Privacy policy](https://darkmessiah0071.github.io/titleforge-privacy/): Data handling policy
+- [Terms of Service](https://darkmessiah0071.github.io/titleforge-privacy/terms.html): Trader details, cancellation and refunds
+- [Chrome Web Store](https://chromewebstore.google.com/detail/bpkaeiibmcolnibpionkiekgnobgfknp)
+
+## Key facts
+
+- Basic: 5 optimisations a day
+- Premium: $4.99 monthly, $39.99 yearly, or $88 lifetime (USD, billed via ExtensionPay and Stripe)
+- Yearly and Lifetime add bulk mode and history export (CSV)
+- No page content, titles or descriptions are sent to a server
+- Cancel from Settings with Manage / Cancel Subscription, via the ExtensionPay / Stripe receipt email, or by emailing support
+- Support: imdarkmessiah007@gmail.com
+- Operated by Cabling Gods Limited (Company No. 17291267), United Kingdom

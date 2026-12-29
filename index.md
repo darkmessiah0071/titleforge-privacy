@@ -5,12 +5,12 @@ title: Privacy Policy – TitleForge AI
 
 # Privacy Policy
 
-**TitleForge AI – Title & Description Optimizer**
+**TitleForge AI – Title & Description Optimiser**
 **Chrome Extension ID:** bpkaeiibmcolnibpionkiekgnobgfknp
 
-**Last updated:** March 2026
+**Last updated:** 29 December 2026
 **Developer:** TitleForge
-**Contact:** Available via the Chrome Web Store listing
+**Contact:** [imdarkmessiah007@gmail.com](mailto:imdarkmessiah007@gmail.com)
 
 ---
 
@@ -109,7 +109,7 @@ If we make material changes to this privacy policy, we will update the "Last upd
 
 ## 9. Contact
 
-If you have questions about this privacy policy, please contact us through the Chrome Web Store listing page:
+If you have questions about this privacy policy, please email imdarkmessiah007@gmail.com or contact us through the Chrome Web Store listing page:
 [https://chromewebstore.google.com/detail/bpkaeiibmcolnibpionkiekgnobgfknp](https://chromewebstore.google.com/detail/bpkaeiibmcolnibpionkiekgnobgfknp)
 
 ---
